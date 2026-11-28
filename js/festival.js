@@ -63,17 +63,19 @@ function mostrarFestival() {
 }
 
 const gostos = document.getElementById("gostos");
-const gostarBTN = document.getElementById("gosto-btn");
+let gostarBTN = document.querySelector('.like-btn');
 let gostou = false;
 let contagemGostos = Number(gostos.textContent) || 2314;
+gostos.textContent = contagemGostos;
+gostarBTN.classList.remove('active');
 
 gostarBTN.addEventListener("click", () => {
     gostou = !gostou;
     contagemGostos += gostou ? 1 : -1;
-    gostarBTN.textContent = gostou ? "Retirar Gosto" : "Gostar";
+
+    gostarBTN.classList.toggle('active', gostou);
     gostos.textContent = contagemGostos;
 });
 
-mostrarFestival();
 
 mostrarFestival();
