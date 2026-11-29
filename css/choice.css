@@ -1,4 +1,3 @@
-
 .all {
     box-sizing: border-box;
     width: 100%;
@@ -11,6 +10,16 @@ h1 {
     margin: 50px 0;
 }
 
+.resumo p:first-child {
+    font-weight: bold;
+    font-size: large;
+}
+.resumo p:last-child {
+    font-weight: bold;
+}
+.resumo p{
+    margin-top: -5px;
+}
 .option {
     box-sizing: border-box;
     display: flex;

@@ -151,3 +151,14 @@ document.addEventListener("click", (event) => {
     campo.dispatchEvent(new Event("input", { bubbles: true }));
 });
 
+function atualizarBotoes(campo) {
+    const qtd = campo.valueAsNumber || 0;
+    campo.parentElement.querySelector(".btn-menos").disabled = qtd <= MIN;
+    campo.parentElement.querySelector(".btn-mais").disabled = qtd >= MAX;
+}
+
+document.addEventListener("input", (e) => {
+    if (e.target.matches(".quant_item")) atualizarBotoes(e.target);
+});
+
+document.querySelectorAll(".quant_item").forEach(atualizarBotoes);

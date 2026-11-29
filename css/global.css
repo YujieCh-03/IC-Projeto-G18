@@ -2,7 +2,7 @@ body {
     font-family: Arial, sans-serif;
     margin: 0;
     background: white;
-    text-align: center;
+    text-align: left;
 }
 main {
     width: auto;
@@ -15,6 +15,12 @@ nav {
     gap: 20px;
     text-align: center;
     margin: 50px 0;
+}
+h1{
+    text-align: center;
+}
+.sub-titulo{
+    text-align: left;
 }
 
 .option {
@@ -86,7 +92,7 @@ a{
     padding: 25px;
     border-radius: 8px;
     background: white;
-    text-align: center;
+    text-align: left;
 }
 
 .primario, .secundario {
@@ -94,6 +100,8 @@ a{
     margin-top: 20px 5px;
     padding: 15px;
     border-radius: 10px;
+    width: 45%;
+    text-align: center;
 }
 
 .primario{
@@ -107,7 +115,6 @@ a{
 
 .secundario{
     color: #222;
-    margin: 5px;
     border: 1px solid #222;
 }
 
@@ -117,7 +124,7 @@ a{
     justify-content: space-evenly;
     align-items: center;
     gap:15px;
-    margin-top: 15px;
+    margin-top: 10px;
 }
 
 .btn-menos, .btn-mais{
@@ -127,6 +134,20 @@ a{
     width: 40px;
     height: 35px;
     margin: 5px;
+}
+body .tlm button:disabled {
+    background: #e7e7e770;
+    color: #6c6579;
+    border-color: #ded8e7;
+    cursor: default;
+}
+
+/* barrinha */
+.barrinha{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
 }
 
 .notif{
@@ -772,13 +793,6 @@ body .tlm .adicionaramigos {
     color: white;
     border-radius: 12px;
     font-weight: 600;
-}
-
-body .tlm button:disabled {
-    background: #edeaf2;
-    color: #6c6579;
-    border-color: #ded8e7;
-    cursor: default;
 }
 
 

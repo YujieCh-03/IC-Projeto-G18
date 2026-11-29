@@ -36,11 +36,24 @@ h1 {
     margin-left: auto;
 }
 
+.resumo p:first-child {
+    font-weight: bold;
+    font-size: large;
+}
+.resumo p:last-child {
+    font-weight: bold;
+}
+.resumo p{
+    margin-top: -5px;
+}
 
+.form{
+    margin-top: 30px;
+}
 .form label {
     display: block;
     font-size: 15px;
-    margin: 20px 0 8px;
+    margin: 10px 0 5px;
 }
 
 .form input {
@@ -71,7 +84,7 @@ h1 {
     height: 52px;
     margin-top: 32px;
     padding: 12px;
-    background: #222;
+    background: #5e1e9b;
     color: white;
     border: 0;
     border-radius: 8px;

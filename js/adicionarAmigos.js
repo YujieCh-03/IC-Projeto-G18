@@ -1,10 +1,10 @@
 const utilizadores=[
-    "joao",
-    "tiago",
-    "maria",
-    "pedro",
-    "sofia",
-    "lucas"
+    "João",
+    "Tiago",
+    "Maria",
+    "Pedro",
+    "Sofia",
+    "Lucas"
 ];
 
 

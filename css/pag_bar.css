@@ -3,10 +3,13 @@
     height: 500px;
     overflow-y: scroll;
 }
-
-h4{
-    margin: 10px;
+h1{
     text-align: left;
+}
+h2{
+    text-align: left;
+    margin-bottom: 0px;
+    margin-top: -15px;
 }
 
 /* Itens */
@@ -40,16 +43,19 @@ input::-webkit-inner-spin-button {
 
 /* Firefox */
 input[type=number] {
-    -moz-appearance: textfield;
+    appearance: textfield;
 }
 
 /* total */
 .total{
-    margin: 10px;
     text-align: left;
+    margin-top: 5px;
 }
 
 /* caixa pop up da hora */
+h4{
+    margin-bottom: -8px;
+}
 .caixa_horas{
     display: flex;
     flex-direction: row;

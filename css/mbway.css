@@ -1,7 +1,7 @@
 .inputMBWay, .selectMBWay{
-  width: 33%;
-  padding: 10px;
-  box-sizing: border-box;
+    width: 33%;
+    padding: 10px;
+    box-sizing: border-box;
 }
 
 .btn-mbway{
@@ -23,6 +23,27 @@
     text-decoration: none;
     text-align: center;
     line-height: 28px;
+}
+
+.resumo p:first-child {
+    font-weight: bold;
+    font-size: large;
+}
+.resumo p:last-child {
+    font-weight: bold;
+}
+.resumo p{
+    margin-top: -5px;
+}
+
+.form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.form label {
+    display: block;
+    margin: 0px 0 -15px;
 }
 
 .btn-mbway:hover{

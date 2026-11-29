@@ -10,7 +10,6 @@
 }
 
 .ticket-list {
-    margin-top: 20px;
     display: flex;
     flex-direction: column;
     gap: 15px;
@@ -26,6 +25,7 @@
     border: 2px solid #222;
     border-radius: 10px;
     text-decoration: none;
+    text-align: left;
     color: #000;
     background-color: #fafafa;
     transition: transform 0.15s ease, background-color 0.15s ease;

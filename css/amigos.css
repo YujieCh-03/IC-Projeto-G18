@@ -10,9 +10,17 @@
     bottom: 20px;
     left: 50%;
     transform: translateX(-50%);
+    text-align: center;
 }
-
-
+h2{
+    margin-bottom: 5px;
+}
+h3, h4{
+    margin-bottom: -5px;
+}
+h4{
+    margin-top: -5px;
+}
 .amigo {
     display: flex;
     align-items: center;
