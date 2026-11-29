@@ -124,28 +124,56 @@
 }
 
 
-.festival .botoes {
+.tlm.festival .botoes {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
     flex-shrink: 0;
-    gap: 0;
+    gap: 4px;
     margin: 0;
-    border: 1px solid black;
-}
-
-.festival .botoes a {
-    display: grid;
-    place-items: center;
-    min-height: 48px;
     padding: 4px;
-    color: black;
-    font-size: 13px;
-    text-align: center;
-    overflow-wrap: anywhere;
+    background: #fff;
+    border: 1px solid #e2dcea;
+    border-radius: 14px;
+    box-shadow: 0 2px 8px rgb(45 30 75 / 6%);
 }
 
-.festival .botoes a + a {
-    border-left: 1px solid black;
+.tlm.festival .botoes a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    min-height: 56px;
+    gap: 4px;
+    padding: 5px 2px;
+    border: 1px solid #cbb8e4;
+    border-radius: 10px;
+    background: transparent;
+    color: #60349c;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.2;
+    text-decoration: none;
+}
+
+.tlm.festival .botoes svg {
+    width: 22px;
+    height: 22px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.tlm.festival .botoes a:active {
+    background: #f0eafa;
+}
+
+.tlm.festival .botoes a:focus-visible {
+    outline: 2px solid #6d28d9;
+    outline-offset: -2px;
+    background: #f0eafa;
 }
 
 .minha-posicao {
