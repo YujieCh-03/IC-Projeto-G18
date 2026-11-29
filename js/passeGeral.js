@@ -97,21 +97,6 @@ const qtdSpan = document.getElementById("quantidade-bilhetes");
 const btnMenos = document.getElementById("btn-menos-b");
 const btnMais = document.getElementById("btn-mais-b");
 
-btnMenos.addEventListener("click", () => {
-    let qtd = parseInt(qtdSpan.textContent);
-    if (qtd > MIN) {
-        qtdSpan.textContent = qtd - 1;
-    }
-});
-
-btnMais.addEventListener("click", () => {
-    let qtd = parseInt(qtdSpan.textContent);
-    if (qtd < MAX) {
-        qtdSpan.textContent = qtd + 1;
-    }
-});
-
-
 function atualizarBotoes() {
     const qtd = parseInt(qtdSpan.textContent);
     btnMenos.disabled = qtd <= MIN;
