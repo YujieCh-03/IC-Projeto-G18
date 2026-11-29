@@ -16,6 +16,10 @@
     align-items: center;
 }
 
+#sem-bilhetes{
+    margin-top: -5px;
+    margin-left: -5px;
+}
 
 .ticket-card {
     display: block;
