@@ -48,7 +48,8 @@
 .imgCartaz{
     width: 80%;
     height: auto;
-    border-radius: 10px;
+    padding-left: 10%;
+    padding-right: 10%;
 }
 
 .bilhetes{
@@ -63,10 +64,6 @@
     border: 1px solid #ccc;
     border-radius: 12px;
     padding: 10px;
-}
-
-#descricao{
-    padding-left: 10px;
 }
 
 #horarios{
