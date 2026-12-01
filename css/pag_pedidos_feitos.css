@@ -5,6 +5,10 @@
     padding: 15px 25px;
 }
 
+#fazer_pedido{
+    width: 80%;
+}
+
 /*pedidos */
 #pag_pedidos{
     display: flex;
@@ -61,6 +65,12 @@
 .qrcode_pedido{
     width: 100%;
     height: auto;
+}
+#qrcode_pedido .popup-caixa{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 }
 #apagar_pedido .popup-caixa > .secundario {
     display: flex;

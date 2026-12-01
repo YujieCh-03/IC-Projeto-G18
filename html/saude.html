@@ -23,8 +23,8 @@
             <p>Taxa de álcool: 0,0 g/L</p>
             <p>Saturação de oxigénio: 98%</p>
         </div>
-        <a class="saude-socorro" href="#pedir-socorro">
-    Primeiros socorros
+        <a class="saude-socorro" id="btn-socorro" href="#pedir-socorro">
+        Primeiros socorros
         </a>
     </main>
     <div class="pop" id="pedir-socorro">
@@ -33,11 +33,11 @@
         <p>Precisa de assistência?</p>
 
         <div class="respostas">
+            <a class="primario" id="pedir-ajuda" href="#socorro-enviado" >
+                Pedir Socorro
+            </a>
             <a class="secundario" href="#">
                 Cancelar
-            </a>
-            <a class="primario" href="#socorro-enviado">
-                Pedir ajuda
             </a>
         </div>
     </div>
@@ -49,10 +49,10 @@
         <p>A equipa de primeiros socorros está a caminho.</p>
 
         <div class="respostas">
+            <button type="button" id="cancelar-socorro" class="secundario">Cancelar socorro</button>
             <button type="button" id="fechar-socorro" class="secundario">
                 Fechar
             </button>
-            <button type="button" id="cancelar-socorro">Cancelar pedido</button>
         </div>
     </div>
 </div>

@@ -51,7 +51,7 @@
     cursor: pointer;
 }
 
-#cancelar-socorro {
+#cancelar-socorro{
     background: #fff1f3;
     color: #a61b31;
     border: 1px solid #efc9d0;
@@ -67,4 +67,27 @@
     padding: 15px;
     border-radius: 10px;
     font-weight: bold;
+}
+body .saude .saude-socorro.ativo {
+    background: #fff1f3;
+    color: #a61b31;
+    border: 1px solid #efc9d0;
+}
+
+body .saude .saude-socorro.ativo:hover {
+    background: #fce0e5;
+    border-color: #efc9d0;
+}
+
+body .saude .saude-socorro,
+body #pedir-socorro .primario {
+    background: var(--cor-perigo);
+    color: white;
+    border-color: var(--cor-perigo);
+}
+
+body .saude .saude-socorro:hover,
+body #pedir-socorro .primario:hover {
+    background: #921c2c;
+    border-color: #921c2c;
 }

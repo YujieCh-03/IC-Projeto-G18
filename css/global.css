@@ -795,20 +795,6 @@ body .tlm .adicionaramigos {
     font-weight: 600;
 }
 
-
-body .saude .saude-socorro,
-body #pedir-socorro .primario {
-    background: var(--cor-perigo);
-    color: white;
-    border-color: var(--cor-perigo);
-}
-
-body .saude .saude-socorro:hover,
-body #pedir-socorro .primario:hover {
-    background: #921c2c;
-    border-color: #921c2c;
-}
-
 body .tlm .amigo button,
 body .tlm .btn-apagar_pedido {
     background: #fff1f3;
