@@ -1,5 +1,7 @@
 .intro {
     display: flex;
+    flex-direction: row;
+    justify-content: space-between;
     align-items: center;
     gap: 15px;
 }
@@ -46,10 +48,8 @@
 }
 
 .imgCartaz{
-    width: 80%;
+    width: 100%;
     height: auto;
-    padding-left: 10%;
-    padding-right: 10%;
 }
 
 .bilhetes{
@@ -74,7 +74,7 @@
     border-radius: 12px;
     padding-bottom: 10px;
     padding-top: 10px;
-    width: 80%;
+    width: 100%;
     font-weight: bold;
 }
 
