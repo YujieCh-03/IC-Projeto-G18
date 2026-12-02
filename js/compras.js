@@ -24,6 +24,19 @@ function lerCarteira() {
         carteira = { compras: {}, bilhetes: [] };
     }
 
+    const idOferta = 'oferta-boas-vindas';
+    carteira.compras[idOferta] = {
+        id: idOferta,
+        idFestival: '1',
+        festival: 'Super Bock Super Rock',
+        tipo: 'Passe Geral',
+        datas: '18, 19 e 20 de Julho 2027',
+        datasFestival: '18, 19 e 20 de Julho 2027',
+        nome: 'Convidado'
+    };
+    carteira.bilhetes.unshift({ id: idOferta + '-1', compra: idOferta, numero: 1 });
+
+    
     for (let i = 0; i < localStorage.length; i++) {
         const chave = localStorage.key(i);
         if (chave !== null && chave.startsWith(prefixoCompra)) {
