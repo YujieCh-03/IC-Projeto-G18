@@ -931,3 +931,25 @@ body .tlm .all {
     margin: 0;
     padding: 0;
 }
+
+#sucesso > div {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+#sucesso h2 {
+    grid-column: 1 / -1;
+    margin: 0;
+    text-align: center;
+}
+
+#sucesso a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: auto;
+    margin: 0;
+    padding: 10px 8px;
+    text-align: center;
+}
