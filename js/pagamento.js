@@ -36,12 +36,16 @@ function temDigitos(valor, tamanho) {
 }
 
 function mostrarAvisoPagamento(campo, mensagem) {
-    const aviso = document.getElementById('aviso-pagamento');
-    document.getElementById('mensagem-aviso-pagamento').textContent = mensagem;
-    aviso.addEventListener('close', function () {
+    const aviso = document.getElementById("aviso-pagamento");
+    document.getElementById("mensagem-aviso-pagamento").textContent = mensagem;
+    aviso.style.display = "flex";
+
+    const ok = document.getElementById("fechar-aviso");
+    ok.focus();
+    ok.onclick = function() {
+        aviso.style.display = "none";
         campo.focus();
-    }, { once: true });
-    aviso.showModal();
+    };
 }
 
 function validarDadosPagamento(form) {
@@ -214,6 +218,13 @@ if (formPagamento !== null) {
 } else if (document.getElementById('metodo-recibo') !== null) {
     mostrarRecibo();
 }
+
+
+
+
+
+
+
 
 
 
