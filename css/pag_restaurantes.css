@@ -37,6 +37,9 @@ form {
     border-radius: 5px;
     font-weight: bold;
 }
+#linkPedidos{
+    font-size: larger;
+}
 .dot {
     position: absolute;
     top:-10px;

@@ -1,11 +1,12 @@
 const linkPedidos = document.getElementById("linkPedidos");
-const num = lerPedidosPagos().length;
 
-if(num > 0 && linkPedidos){
-    const div = document.createElement("div");
-    div.className = "notif";
-    div.textContent = num;
+if (linkPedidos && typeof lerPedidosPagos === "function") {
+    const num = lerPedidosPagos().length;
 
-    linkPedidos.appendChild(div);
+    if (num > 0) {
+        const div = document.createElement("div");
+        div.className = "notif";
+        div.textContent = num;
+        linkPedidos.appendChild(div);
+    }
 }
-
