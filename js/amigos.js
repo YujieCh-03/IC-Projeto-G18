@@ -41,8 +41,15 @@ function mostrarAmigos() {
         remover.textContent = "Remover";
 
         remover.onclick = function() {
-            removerAmigo(nome);
-        };
+    document.getElementById("pergunta-amigo").textContent =
+        "Queres remover " + nome + " da tua lista de amigos?";
+    location.hash = "popup-amigo";
+
+    document.getElementById("confirmar-amigo").onclick = function() {
+        location.hash = "";
+        removerAmigo(nome);
+    };
+};
 
         div.appendChild(texto);
         div.appendChild(detalhes);
@@ -93,3 +100,4 @@ document.addEventListener("DOMContentLoaded", function() {
 
     mostrarAmigos();
 });
+
