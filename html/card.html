@@ -44,13 +44,13 @@
             </form>
         </main>
 
-        <dialog id="aviso-pagamento" class="popup-box" aria-labelledby="titulo-aviso-pagamento" aria-describedby="mensagem-aviso-pagamento">
-            <h2 id="titulo-aviso-pagamento">Verifique os dados</h2>
-            <p id="mensagem-aviso-pagamento"></p>
-            <form method="dialog">
-                <button class="primario" type="submit">OK</button>
-            </form>
-        </dialog>
+        <div id="aviso-pagamento" class="pop">
+    <div class="popup-caixa">
+        <h2>Verifique os dados</h2>
+        <p id="mensagem-aviso-pagamento"></p>
+        <button type="button" class="primario" id="fechar-aviso">OK</button>
+    </div>
+    </div>
 
         <div id="confirmacao" class="pop" style="display: none">
             <div class="popup-box">
@@ -72,5 +72,8 @@
     </div>
 </body>
 </html>
+
+
+
 
 
