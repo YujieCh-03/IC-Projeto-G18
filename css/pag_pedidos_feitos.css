@@ -83,3 +83,19 @@
     justify-content: center;
     align-items: center;
 }
+
+#pag_pedidos .popup-caixa > div {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+#pag_pedidos .popup-caixa > div > a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: auto;
+    margin: 0;
+    padding: 10px 8px;
+    text-align: center;
+}
