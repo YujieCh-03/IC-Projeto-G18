@@ -454,10 +454,6 @@ body .secundario,
 body .tlm .pdf-btn,
 body .tlm .ajuda-btn,
 body .tlm .ajuda_hora,
-body .tlm .btn-qrcode_pedido,
-body .tlm .btn-recibo_pedido,
-body .tlm .btn-repetir_pedido,
-body .tlm .btn-apagar_pedido,
 body .tlm .ped1 {
     box-sizing: border-box;
     display: inline-flex;
@@ -667,40 +663,6 @@ body .tlm .caixa_horas {
     flex-wrap: wrap;
     gap: 8px;
     padding: 10px 0;
-}
-
-
-body .tlm .pedido_porLevantar,
-body .tlm .pedido_levantado {
-    box-sizing: border-box;
-    width: 100%;
-    gap: 12px;
-    padding: 14px;
-    background: white;
-    border: 1px solid var(--cor-borda);
-    border-radius: 14px;
-}
-
-body .tlm .pedido_porLevantar {
-    border-left: 4px solid var(--cor-principal);
-}
-
-body .tlm .pedido_levantado {
-    border: 1px solid var(--cor-borda);
-}
-
-body .tlm .tempo_espera {
-    color: var(--cor-secundaria);
-    font-size: 13px;
-}
-
-body .tlm .btn-qrcode_pedido,
-body .tlm .btn-recibo_pedido,
-body .tlm .btn-repetir_pedido,
-body .tlm .btn-apagar_pedido {
-    width: auto;
-    min-width: 76px;
-    font-size: 12px;
 }
 
 body .tlm .horario-tabela,

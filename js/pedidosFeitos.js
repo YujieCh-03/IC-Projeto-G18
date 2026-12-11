@@ -37,6 +37,7 @@ function atualizarLista() {
         novoPedido.className = levantado ? "pedido_levantado" : "pedido_porLevantar";
 
         const div1 = document.createElement("div");
+        div1.className="div1";
         const bar_pedido = document.createElement("p");
         bar_pedido.className = "nome_bar";
         bar_pedido.textContent = pedido.festival;
