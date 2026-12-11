@@ -42,8 +42,10 @@ function prepararPedidoBar(menu) {
     }
 
     function atualizarTotal() {
-        total.textContent = ' ' + formatarEuros(lerMenu().total);
-    }
+    const pedido = lerMenu();
+    total.textContent = ' ' + formatarEuros(pedido.total);
+    pedir.disabled = pedido.itens.length === 0;
+}
     atualizarTotal();
     menu.addEventListener('input', atualizarTotal);
 
@@ -61,8 +63,10 @@ function prepararPedidoBar(menu) {
         return pedido;
     }
 
-    pedir.addEventListener('click', function (event) {
-        if (lerPedidoValido() === null) event.preventDefault();
+    pedir.addEventListener('click', function () {
+    if (lerPedidoValido()) {
+        location.hash = 'fazer_pedido';
+    }
     });
 
     confirmar.addEventListener('click', function (event) {
