@@ -12,7 +12,11 @@ function atualizarSocorro() {
     avisoSocorro.hidden = !ativo;
 
     btnPedir.classList.toggle("ativo", ativo);
+    if (btnPedir.classList.contains("mapa-ponto")) {
+    btnPedir.setAttribute("aria-label", ativo ? "Ver pedido de socorro" : "Pedir primeiros socorros");
+} else {
     btnPedir.textContent = ativo ? "Cancelar socorro" : "Primeiros socorros";
+}
     btnPedir.href = ativo ? "#socorro-enviado" : "#pedir-socorro";
 }
 
