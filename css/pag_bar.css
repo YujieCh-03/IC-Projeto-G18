@@ -80,6 +80,9 @@ h4{
 }
 
 .fazer_pedido{
+    border: 0;
+    font: inherit;
+    cursor: pointer;
     font-weight: bold;
     text-decoration: none;
     color: white;
@@ -88,6 +91,12 @@ h4{
     padding: 10px 15px;
     height: 30px;
 }
+
+.fazer_pedido:disabled {
+    background-color: #777;
+    cursor: not-allowed;
+}
+
 .btn-fazer_pedido{
     display: flex;
     flex-direction: row;
