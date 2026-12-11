@@ -52,3 +52,41 @@ document.addEventListener("DOMContentLoaded", () => {
 
     main.appendChild(div);
 });
+
+
+//sort da tabela
+const ordem = {};
+
+function sortTable(n) {
+    const tbody = document.querySelector(".horario-tabela tbody");
+    ordem[n] = ordem[n] === 1 ? -1 : 1;
+
+
+    const chave = tr => {
+        const t = tr.cells[n].textContent.trim();
+        if (n === 0) return t;
+        if (n !== 1) return Number(t);
+        const [, h, m] = t.match(/^(\d+)h(\d+)?/);
+        return Number(tr.cells[3].textContent) * 2000 + Number(h) * 60 + Number(m || 0);
+    };
+
+    Array.from(tbody.rows)
+        .sort((a, b) => {
+            const x = chave(a), y = chave(b);
+            return ordem[n] * (n === 0 ? x.localeCompare(y, "pt") : x - y);
+        })
+        .forEach(tr => tbody.appendChild(tr));
+
+    document.querySelectorAll(".horario-tabela th").forEach((th, i) => {
+        if (i !== n) ordem[i] = 0;
+        th.dataset.dir = i === n ? (ordem[n] === 1 ? "asc" : "desc") : "";
+    });
+
+}
+
+let dia = "";
+
+function filtrarDia(d) {
+    dia = d;
+    pesquisar_horarios();
+}

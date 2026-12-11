@@ -55,26 +55,6 @@ h4{
     margin-top: 60px;
 }
 
-#localizar {
-    width: 75%;
-    height: 80px;
-    color:black;
-    background: white;
-    border: 3px solid black;
-    border-radius: 10px;
-    font-size: 24px;
-    cursor: pointer;
-}
-
-#localizar:hover {
-    background: #eeeeee;
-}
-
-#localizar:disabled {
-    opacity: 0.5;
-    cursor: not-allowed;
-}
-
 
 
 body .tlm .amigo button {

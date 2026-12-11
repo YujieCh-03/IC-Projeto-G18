@@ -686,7 +686,7 @@ body .tlm .pedido_porLevantar {
 }
 
 body .tlm .pedido_levantado {
-    border-left: 4px solid #26805b;
+    border: 1px solid var(--cor-borda);
 }
 
 body .tlm .tempo_espera {

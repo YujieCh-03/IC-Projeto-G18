@@ -30,22 +30,18 @@ function mostrarAmigos() {
         texto.textContent=nome;
 
         const detalhes = document.createElement("button");
-        detalhes.textContent = "Ver detalhes";
+        detalhes.textContent = "Localizar";
+        detalhes.onclick = () => localizarAmigo(nome);
 
-        detalhes.onclick = function() {
-            window.location.href =
-                "detalhe_amigo.html?nome=" +
-                encodeURIComponent(nome);
-        };
         const remover = document.createElement("button");
         remover.textContent = "Remover";
 
         remover.onclick = function() {
-    document.getElementById("pergunta-amigo").textContent =
+        document.getElementById("pergunta-amigo").textContent =
         "Queres remover " + nome + " da tua lista de amigos?";
-    location.hash = "popup-amigo";
+        location.hash = "popup-amigo";
 
-    document.getElementById("confirmar-amigo").onclick = function() {
+        document.getElementById("confirmar-amigo").onclick = function() {
         location.hash = "";
         removerAmigo(nome);
     };
