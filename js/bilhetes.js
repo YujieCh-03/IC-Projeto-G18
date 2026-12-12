@@ -13,12 +13,27 @@ function atualizarLista() {
         const cartao = document.createElement("a");
         cartao.className = "ticket-card";
         cartao.href = 'verbilhete.html?id=' + bilhete.id;
+
+        const div1 = document.createElement("div");
+        div1.className = "div1";
+        const div2 = document.createElement("div");
+        div2.className = "div2";
+
         const titulo = document.createElement("h3");
         titulo.textContent = compra.festival;
         const tipo = document.createElement("p");
         tipo.textContent = compra.tipo + ' · ' + compra.datas;
-        cartao.appendChild(titulo);
-        cartao.appendChild(tipo);
+        div2.appendChild(titulo);
+        div2.appendChild(tipo);
+
+        const img = document.createElement("img");
+        img.src = '../files/festivais/logo' + compra.idFestival + '.png';
+        img.alt = "Logo " + compra.festival;
+        img.className = "ticket-logo";
+        div1.appendChild(img);
+
+        cartao.appendChild(div1);
+        cartao.appendChild(div2);
         lista.appendChild(cartao);
     }
 }

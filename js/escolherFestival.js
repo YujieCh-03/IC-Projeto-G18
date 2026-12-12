@@ -39,6 +39,11 @@ function atualizarFestivais() {
             parametros.set('id', compra.idFestival);
         }
 
+        const div1 = document.createElement("div");
+        div1.className = "div1";
+        const div2 = document.createElement("div");
+        div2.className = "div2";
+
         const cartao = document.createElement("a");
         cartao.className = "ticket-card";
         cartao.href = 'festivalhome.html?' + parametros;
@@ -46,12 +51,22 @@ function atualizarFestivais() {
         const titulo = document.createElement("h3");
         titulo.textContent = compra.festival;
         cartao.appendChild(titulo);
+        div2.appendChild(titulo);
 
         if (compra.datasFestival) {
             const datas = document.createElement("p");
             datas.textContent = compra.datasFestival;
-            cartao.appendChild(datas);
+            div2.appendChild(datas);
         }
+
+        const img = document.createElement("img");
+        img.src = '../files/festivais/logo' + compra.idFestival + '.png';
+        img.alt = "Logo " + compra.festival;
+        img.className = "ticket-logo";
+        div1.appendChild(img);
+
+        cartao.appendChild(div1);
+        cartao.appendChild(div2);
 
         listaFestivais.appendChild(cartao);
     }

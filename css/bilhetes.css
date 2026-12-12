@@ -22,7 +22,10 @@
 }
 
 .ticket-card {
-    display: block;
+    display: flex;
+    flex-direction: row;
+    justify-content: left;
+    align-items: center;
     width: 100%;
     max-width: 220px;
     padding: 20px;
@@ -33,6 +36,7 @@
     color: #000;
     background-color: #fafafa;
     transition: transform 0.15s ease, background-color 0.15s ease;
+    gap:12px;
 }
 
 main .voltar-btn {
@@ -40,4 +44,11 @@ main .voltar-btn {
     display: block;
     width: fit-content;
     margin-bottom: 20px;
+}
+
+.ticket-logo{
+    width: 56px;
+    height: 56px;
+    object-fit: cover;
+    border-radius: 10px;
 }
