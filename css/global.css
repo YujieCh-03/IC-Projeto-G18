@@ -148,6 +148,7 @@ body .tlm button:disabled {
     flex-direction: row;
     justify-content: center;
     align-items: center;
+    gap: 10px;
 }
 
 .notif{
@@ -262,14 +263,6 @@ body .tlm :is(
     font-weight: 600;
 }
 
-body .tlm :is(
-    .voltar-btn,
-    .saude-voltar,
-    .horario-voltar
-):hover {
-    background: #eee7fa;
-}
-
 
 body .tlm .option {
     box-sizing: border-box;
@@ -284,11 +277,6 @@ body .tlm .option {
     box-shadow: 0 3px 10px rgba(45, 30, 75, 0.04);
     font-size: 16px;
     font-weight: 600;
-}
-
-body .tlm .option:hover {
-    background: var(--cor-suave);
-    border-color: #cbb7ee;
 }
 
 body .tlm .option .icon {
@@ -372,7 +360,6 @@ body #pesquisa {
 
 body #form_bilhete {
     display: block;
-    margin: 16px 6px;
     text-align: left;
 }
 
@@ -424,22 +411,6 @@ body .primario {
     margin: 5px;
 }
 
-body .primario:hover,
-body .tlm :is(
-    .confirm,
-    .save,
-    .pagar-btn,
-    .guardar-btn,
-    .btn-pagamento,
-    .btn-mbway,
-    .confirm-mbway,
-    .fazer_pedido,
-    .ped2
-):hover {
-    background: var(--cor-principal-hover);
-    border-color: var(--cor-principal-hover);
-}
-
 body .tlm :is(.confirm, .save, .fazer_pedido) {
     height: auto;
 }
@@ -476,12 +447,6 @@ body .secundario {
     margin: 5px;
 }
 
-body .secundario:hover,
-body .tlm .pdf-btn:hover,
-body .tlm .ajuda-btn:hover {
-    background: var(--cor-suave);
-}
-
 
 body .tlm .ticket-card,
 body .tlm .ticket-detail-card,
@@ -505,13 +470,6 @@ body .tlm .festivais {
     padding: 12px;
     font-size: 15px;
     line-height: 1.4;
-}
-
-body .tlm .festivais:hover,
-body .tlm .ticket-card:hover,
-body .tlm .bilheteCPreço:hover {
-    background: var(--cor-suave);
-    border-color: #cbb7ee;
 }
 
 body .tlm .imgFestival {
@@ -563,10 +521,6 @@ body .tlm .rest {
     border: 1px solid var(--cor-borda);
     border-radius: 14px;
     box-shadow: 0 3px 10px rgba(45, 30, 75, 0.04);
-}
-
-body .tlm .rest:hover {
-    border-color: #bda2e6;
 }
 
 body .tlm .img_rest {
@@ -858,18 +812,10 @@ body .tlm .amigo button:not(.btn-remover) {
     border: 1px solid #d9c8f0;
 }
 
-body .tlm .amigo button:not(.btn-remover):hover {
-    background: #e9dff8;
-}
-
 body .tlm .amigo button.btn-remover {
     background: #fff1f3;
     color: #b42336;
     border: 1px solid #efc9d0;
-}
-
-body .tlm .amigo button.btn-remover:hover {
-    background: #fce0e5;
 }
 
 body .tlm .voltar-btn {

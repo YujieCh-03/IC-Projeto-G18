@@ -36,15 +36,22 @@ h1 {
     margin-left: auto;
 }
 
+.resumo{
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 10px;
+    background-color: white;
+}
 .resumo p:first-child {
     font-weight: bold;
     font-size: large;
 }
 .resumo p:last-child {
     font-weight: bold;
+    margin-bottom: -5px;
 }
 .resumo p{
-    margin-top: -5px;
+    margin-top: -2px;
 }
 
 .form{
@@ -146,9 +153,9 @@ h1 {
     position: fixed;
     inset: 0;
     background: rgba(0, 0, 0, 0.35);
-    align-items: center;
-    justify-content: center;
     padding: 20px;
+    justify-content: center;
+    align-items: center;
 }
 
 .popup:target {
@@ -162,7 +169,7 @@ h1 {
     padding: 25px;
     border-radius: 8px;
     background: white;
-    text-align: center;
+    text-align: left;
 }
 
 .popup-box h2 {

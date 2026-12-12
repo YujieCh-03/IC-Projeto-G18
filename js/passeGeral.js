@@ -56,6 +56,10 @@ function prepararCompra() {
     }
     confirmacao.style.display = 'none';
 
+    const pagarBTN = form.querySelector(".pagar-btn");
+    const validar = () => { pagarBTN.disabled = !form.checkValidity(); };
+    form.addEventListener("input", validar);
+    validar();
 
     form.addEventListener('submit', function (event) {
         event.preventDefault();
@@ -78,9 +82,10 @@ function prepararCompra() {
             return;
             }
         document.querySelector('.valores-pergunta').textContent =
-            pedido.festival + ' · ' + pedido.tipo + ' · ' + pedido.datas
-            + ' · Quantidade: ' + pedido.quantidade + ' × ' + formatarEuros(pedido.preco)
-            + ' · Total: ' + formatarEuros(pedido.quantidade * pedido.preco);
+            pedido.festival + ' · ' + pedido.tipo + '\n' 
+            + pedido.datas + '\n' +
+            'Quantidade: ' + pedido.quantidade + ' × ' + formatarEuros(pedido.preco) + '\n' + 
+            'Total: ' + formatarEuros(pedido.quantidade * pedido.preco);
         document.querySelector('.btn-confirmacao .primario').href = 'choice.html?pedido=' + pedido.id;
         confirmacao.style.display = '';
         location.hash = "certeza1";
